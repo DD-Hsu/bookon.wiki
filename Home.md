@@ -1,6 +1,6 @@
 Welcome to the bookon wiki!
 
-# 📚 DD 書庫｜金頁小記
+# 📚 DD Book List
 
 歡迎來到我的閱讀筆記與知識地圖。  
 這裡不只是書的分類與筆記，更是我認識自己、整理思緒與發現世界的空間。
