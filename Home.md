@@ -2,7 +2,7 @@ Welcome to the bookon wiki!
 
 # 📚 DD Book List
 
-歡迎來到我的閱讀筆記與知識地圖。 BTW.DD is my cat
+歡迎來到我的閱讀筆記與知識地圖。 BTW.DD is my cat. 
 這裡不只是書的分類與筆記，更是我認識自己、整理思緒與發現世界的空間。
 
 透過一本本書的選擇、標籤與反思，我嘗試捕捉那些不斷變動卻深刻的關心與好奇。
